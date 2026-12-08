@@ -1,0 +1,18 @@
+EVOLUÇÃO W — PACOTE PWA
+
+IMPORTANTE: este pacote contém o aplicativo web pronto, mas não é um APK Android. Para instalar como aplicativo no Android, os arquivos precisam estar publicados em um endereço HTTPS (por exemplo, hospedagem estática). O navegador exige HTTPS para instalar um PWA com manifest e service worker.
+
+ARQUIVOS
+- index.html: aplicativo
+- manifest.json: identidade e configuração de instalação
+- sw.js: cache offline
+- icons/: ícones do aplicativo
+
+INSTALAÇÃO APÓS PUBLICAR EM HTTPS
+1. Abra o endereço publicado no Google Chrome do celular.
+2. Toque no menu ⋮.
+3. Escolha “Instalar app” ou “Adicionar à tela inicial”.
+4. Confirme “Instalar”.
+5. Abra o ícone Evolução W na tela inicial.
+
+Os dados de treino ficam salvos no armazenamento local do navegador/dispositivo. Exporte seu progresso periodicamente em Ajustes.
